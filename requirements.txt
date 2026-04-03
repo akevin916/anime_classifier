@@ -1,0 +1,8 @@
+numpy>=1.26
+Pillow>=10.0
+scikit-image>=0.22
+scikit-learn>=1.4
+torch>=2.2
+torchvision>=0.17
+matplotlib>=3.8
+seaborn>=0.13

@@ -1,0 +1,51 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Python virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets / local config
+.env
+.env.*
+*.key
+*.pem
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Dataset and experiment artifacts (large files)
+data/raw/
+data/processed/
+outputs/
+
+# Keep project structure placeholders if needed
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model checkpoints and binary artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Optional: notebook outputs can be noisy
+*.nbconvert.ipynb

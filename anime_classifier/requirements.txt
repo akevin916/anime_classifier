@@ -1,0 +1,15 @@
+torch>=2.3.0
+torchvision>=0.18.0
+timm>=1.0.0
+Pillow>=10.0.0
+PyYAML>=6.0.1
+tqdm>=4.66.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+imagehash>=4.3.1
+opencv-python>=4.10.0
+requests>=2.32.0
+tenacity>=8.3.0
+pixivpy3>=3.7.0
+python-dotenv>=1.0.1
+gppt>=4.1.0
